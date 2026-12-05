@@ -60,9 +60,12 @@ fn part1(buttons: &[Button]) -> usize {
             let new_displayed = press_button(&displayed, button);
             let new_presses = presses + 1;
 
-            if new_presses <= 3 && !obtained.contains(&new_displayed) {
-                deque.push_back((new_displayed, new_presses));
+            if !obtained.contains(&new_displayed) {
                 obtained.insert(new_displayed);
+
+                if new_presses < 3 {
+                    deque.push_back((new_displayed, new_presses));
+                }
             }
         }
     }
