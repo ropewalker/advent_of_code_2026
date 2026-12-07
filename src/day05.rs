@@ -2,7 +2,7 @@ use Button::*;
 use aoc_runner_derive::{aoc, aoc_generator};
 use std::collections::{HashSet, VecDeque};
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
 enum Button {
     Append(usize),
     Multiply(usize),
